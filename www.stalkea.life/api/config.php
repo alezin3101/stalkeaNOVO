@@ -1,0 +1,1 @@
+{"success":true,"config":{"mysql_api_base_url":"/api","instagram_api_proxy_url":"/api/instagram","checkout_url":"https://pay.lowify.com.br/checkout.php?product_id=jFVVSG","firebase":{"api_key":"","auth_domain":"","project_id":"","app_id":""}}}
